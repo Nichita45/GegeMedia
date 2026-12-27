@@ -44,3 +44,9 @@ Restart your terminal or GegeMedia after installing so `PATH` refreshes. Still i
 - **Downloads failing on a site:** Update `yt-dlp` with `yt-dlp -U` and retry.
 - **Private, login-gated, or geo-restricted links:** Only public links are supported without sign-in. For large YouTube playlists, unavailable tracks are skipped and listed in the summary; `archive.txt` inside the playlist folder lets interrupted runs resume cleanly.
 - **Video cut or container swap errors:** Uncheck **Fast copy** / **Fast stream copy** to re-encode cleanly when a source codec is incompatible with the target container.
+
+## License & Disclaimer
+
+Licensed under the [MIT License](LICENSE).
+
+GegeMedia is provided for personal use with media you own or have permission to download and convert. Users are responsible for complying with copyright laws and the Terms of Service of any third-party platforms they access.
