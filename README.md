@@ -1,10 +1,10 @@
 # GegeMedia
 
-Windows desktop media converter supporting YouTube (videos, Shorts, playlists), TikTok, Facebook, Instagram, Twitter / X, a Local File Converter (video, audio, and still images), and a Video Cutter / GIF Maker.
+Free to use app that allows you to download videos from many platforms, supporting YouTube (videos, Shorts, playlists), TikTok, Facebook, Instagram, Twitter/X. It also includes a Local File Converter (video, audio, pictures), and a Video Cutter / GIF Maker.
 
 ## Install
 
-Download the latest `GegeMedia_*_x64-setup.exe` installer from the **Releases** page and run it.
+Download the latest `GegeMedia_*_x64-setup.exe` installer from the **Releases** page and run it. Don't forget to check the prerequisites section.
 
 To build from source instead:
 
