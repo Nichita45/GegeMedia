@@ -1,0 +1,24 @@
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Rust / Tauri
+src-tauri/target/
+src-tauri/gen/
+
+# Local config, logs & media outputs
+.env
+.env.*
+settings.json
+*.log
+converter_output/
+output/
+downloads/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
